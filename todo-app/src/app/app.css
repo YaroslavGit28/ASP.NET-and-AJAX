@@ -1,0 +1,41 @@
+.container{
+
+max-width:900px;
+
+margin:auto;
+
+padding:20px;
+
+font-family:Arial, sans-serif;
+
+}
+
+
+
+nav{
+
+display:flex;
+
+gap:20px;
+
+margin-bottom:20px;
+
+}
+
+
+nav a{
+
+text-decoration:none;
+
+color:#2563eb;
+
+font-weight:bold;
+
+}
+
+
+nav a:hover{
+
+text-decoration:underline;
+
+}

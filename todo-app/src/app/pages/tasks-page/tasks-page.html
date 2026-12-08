@@ -1,0 +1,32 @@
+<h2>
+  Мои задачи
+</h2>
+
+
+<app-task-form
+(addTask)="addTask($event)">
+</app-task-form>
+
+
+<p>
+
+Всего: {{total}}
+
+<br>
+
+Выполнено: {{completed}}
+
+</p>
+
+
+
+<app-task-list
+
+[tasks]="tasks"
+
+(remove)="deleteTask($event)"
+
+(complete)="completeTask($event)"
+
+>
+</app-task-list>

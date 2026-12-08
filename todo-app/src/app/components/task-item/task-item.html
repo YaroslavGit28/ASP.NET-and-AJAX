@@ -1,0 +1,28 @@
+<div class="card"
+[class.completed]="task.completed">
+
+
+<h3>
+
+{{task.title}}
+
+</h3>
+
+
+<button (click)="done()">
+
+Выполнено
+
+</button>
+
+
+<button
+class="delete"
+(click)="delete()">
+
+Удалить
+
+</button>
+
+
+</div>

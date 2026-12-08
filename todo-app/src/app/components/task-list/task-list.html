@@ -1,0 +1,18 @@
+<div>
+
+@for(task of tasks; track task.id){
+
+<app-task-item
+
+[task]="task"
+
+(remove)="remove.emit($event)"
+
+(complete)="complete.emit($event)"
+
+>
+</app-task-item>
+
+}
+
+</div>

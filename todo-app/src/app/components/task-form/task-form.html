@@ -1,0 +1,29 @@
+<div class="form">
+
+
+<input
+[(ngModel)]="title"
+placeholder="Введите задачу"
+>
+
+
+<button (click)="addTaskClick()">
+
+Добавить
+
+</button>
+
+
+
+@if(error){
+
+<p class="error">
+
+{{error}}
+
+</p>
+
+}
+
+
+</div>
