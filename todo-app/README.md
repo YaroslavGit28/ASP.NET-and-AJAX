@@ -593,8 +593,3 @@ text-decoration: line-through;
 - уведомлениями.
 
 
----
-
-# Автор
-
-Yaroslav
