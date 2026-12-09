@@ -559,37 +559,10 @@ text-decoration: line-through;
 
 ---
 
-# Проверка требований задания
+# скрины решения
+<img width="1920" height="1103" alt="image" src="https://github.com/user-attachments/assets/b30943a4-ebfa-4e31-83f7-dfd5ee1e504c" />
+<img width="1920" height="1109" alt="image" src="https://github.com/user-attachments/assets/948e34db-9ab4-4f84-a328-0fe48f9bfdd8" />
+<img width="1920" height="1108" alt="image" src="https://github.com/user-attachments/assets/33bba43f-fb14-4a45-af41-333b78139c61" />
 
-
-| Требование | Реализация |
-|---|---|
-| Angular 17+ | ✅ Angular 22 |
-| Standalone | ✅ |
-| provideRouter | ✅ |
-| routerLink | ✅ |
-| ngModel | ✅ |
-| @if | ✅ |
-| @for | ✅ |
-| Добавление задач | ✅ |
-| Удаление задач | ✅ |
-| Выполнение задач | ✅ |
-| Счетчики | ✅ |
-| Страница About | ✅ |
-
-
----
-
-# Возможные улучшения
-
-В дальнейшем приложение можно расширить:
-
-- подключением REST API;
-- базой данных;
-- авторизацией пользователей;
-- фильтрацией задач;
-- поиском;
-- категориями;
-- уведомлениями.
 
 
